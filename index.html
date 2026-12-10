@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="URBANLOOM — a bold marketplace for modern essentials.">
+  <title>URBANLOOM — New energy, everyday essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline"><span>DROP 04 / NEW SEASON</span><span>Free delivery over Rs. 8,000</span><a href="#shop">Explore drop ↘</a></div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-icon">U.</span> URBAN<span>LOOM</span></a>
+    <nav id="nav"><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#story">The mindset</a></nav>
+    <div class="head-right"><button id="searchToggle" aria-label="Search">SEARCH <b>⌕</b></button><button id="openCart" class="bag">BAG <span id="cartCount">0</span></button><button id="menuToggle" class="menu" aria-label="Toggle navigation">☰</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-top"><span>INDEPENDENT FINDS / 2026</span><span>ISB · PK / ONLINE</span></div>
+      <div class="hero-title-wrap"><h1>MAKE<br><span>ROOM</span><i>↗</i><br>FOR <em>MORE.</em></h1><div class="hero-side"><div class="circle-stamp">GOOD<br>STUFF<br><b>ONLY ✳</b></div><p>Objects with purpose.<br>Style without the rules.<br>Your next favorite starts here.</p><a href="#shop" class="arrow-link">SHOP THE DROP <span>↘</span></a></div></div>
+      <div class="hero-photo"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85" alt="Streetwear model in a modern urban setting"><div class="photo-label"><span>FIG. 001</span><b>THE EVERYDAY<br>UNIFORM</b><span>SCROLL TO EXPLORE ↓</span></div><div class="photo-sticker">NEW<br>ENERGY!</div></div>
+      <div class="ticker"><div>LESS ORDINARY ✳ MORE YOU ✳ FIND YOUR FREQUENCY ✳ LESS ORDINARY ✳ MORE YOU ✳ FIND YOUR FREQUENCY ✳</div></div>
+    </section>
+    <section class="categories section" id="categories"><div class="section-top"><span class="index">01 — THE DEPARTMENTS</span><h2>Pick your<br><i>lane.</i></h2><p>Different moods. Same energy.<br>Tap a department and find your thing.</p></div><div class="category-cards">
+      <button class="cat-card cat-wear" data-category="Wear"><span class="cat-no">A / 001</span><span class="cat-bottom"><b>WEAR<br>YOURSELF.</b><i>↗</i></span></button>
+      <button class="cat-card cat-tech" data-category="Tech"><span class="cat-no">B / 002</span><span class="cat-bottom"><b>TECH<br>THAT MOVES.</b><i>↗</i></span></button>
+      <button class="cat-card cat-space" data-category="Space"><span class="cat-no">C / 003</span><span class="cat-bottom"><b>MAKE IT<br>YOUR SPACE.</b><i>↗</i></span></button>
+    </div></section>
+    <section class="shop section" id="shop"><div class="shop-title"><div><span class="index">02 — THE GOOD STUFF</span><h2>Current<br><i>rotation.</i></h2></div><p>Small upgrades. Big main-character energy.<br>Consider this your new tab obsession.</p></div>
+      <div class="controls"><div class="filters" id="filters"><button class="filter active" data-filter="All">ALL ITEMS <sup>08</sup></button><button class="filter" data-filter="Wear">WEAR</button><button class="filter" data-filter="Tech">TECH</button><button class="filter" data-filter="Space">SPACE</button></div><div class="control-right"><label class="search" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="FIND SOMETHING..."></label><select id="sortSelect" aria-label="Sort products"><option value="featured">FEATURED</option><option value="low">PRICE ↑</option><option value="high">PRICE ↓</option></select></div></div>
+      <div class="products" id="productGrid"></div><p id="emptyState" class="empty" hidden>Nothing here. Try another search.</p>
+    </section>
+    <section class="manifesto" id="story"><div class="manifesto-big">NOT HERE<br>TO <span>BLEND IN.</span></div><div class="manifesto-bottom"><span>03 — OUR MINDSET</span><p>We believe everyday things should feel like something. URBANLOOM is a rotating edit of useful, expressive, no-nonsense finds for people writing their own rules.</p><a href="#shop">FIND YOUR NEXT THING ↗</a></div><span class="manifesto-scribble">STAY<br>CURIOUS!</span></section>
+    <section class="newsletter"><div><span class="index">THE INNER CIRCLE</span><h2>IN YOUR<br><i>INBOX.</i></h2><p>New drops, good links, zero boring stuff.</p></div><form id="newsletterForm"><label for="emailInput">EMAIL ADDRESS</label><div class="email-line"><input id="emailInput" type="email" required placeholder="you@somewhere.com"><button type="submit" aria-label="Subscribe">↗</button></div><small id="newsletterMessage">No spam. Unsubscribe whenever.</small></form></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-icon">U.</span> URBAN<span>LOOM</span></a><span>GOOD STUFF FOR REAL LIFE.</span><div><a href="#shop">SHOP</a><a href="#story">ABOUT</a><a href="README.md">INFO</a></div><small>© <span id="year"></span> URBANLOOM / FRONT-END DEMO</small></footer>
+
+  <div class="shade" id="shade"></div><aside class="drawer" id="drawer" aria-hidden="true"><div class="drawer-head"><div><span class="index">YOUR SELECTION</span><h2>BAG <i id="drawerCount">[0]</i></h2></div><button id="closeCart" class="x" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"></div><div id="cartEmpty" class="cart-empty"><span>U.</span><h3>It's quiet in here.</h3><p>Go find something with your name on it.</p><button class="black-btn" id="continueShopping">BACK TO THE SHOP ↗</button></div><div id="cartBottom" class="cart-bottom"><div><span>SUBTOTAL</span><b id="subtotal">Rs. 0</b></div><p>Shipping calculated at checkout.</p><button class="black-btn" id="checkoutBtn">CHECKOUT PREVIEW ↗</button><small>Demo only — no payment is collected.</small></div></aside>
+  <div class="modal-shade" id="checkoutModal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><button class="x modal-x" id="closeCheckout" aria-label="Close checkout">×</button><span class="index">FINAL STEP / DEMO</span><h2 id="checkoutTitle">CHECK<br><i>OUT.</i></h2><p class="modal-note">Preview only. No real order or payment will be created.</p><form id="checkoutForm"><label>FULL NAME<input name="name" required placeholder="Your name"></label><label>EMAIL<input type="email" name="email" required placeholder="you@example.com"></label><label>DELIVERY ADDRESS<textarea name="address" required rows="2" placeholder="Street, city, postal code"></textarea></label><div class="total-line"><span>ORDER TOTAL</span><b id="checkoutTotal">Rs. 0</b></div><button class="black-btn" type="submit">PLACE DEMO ORDER ↗</button></form><div id="orderSuccess" hidden class="success"><span>✓</span><h3>YOU'RE ALL SET.</h3><p>Demo complete. No payment was taken.</p><button id="finishOrder" class="black-btn">BACK TO THE SHOP ↗</button></div></section></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
